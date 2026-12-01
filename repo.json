@@ -1,0 +1,64 @@
+{
+  "repo": "HP-EliteDesk-Hackintosh-EFI",
+  "org": "ocboot",
+  "platform": "Intel",
+  "device_type": "Desktop",
+  "display_name": "HP EliteDesk",
+  "description": "OpenCore 1.0.8 Hackintosh EFI configurations for HP EliteDesk (6 models) — https://ocboot.com",
+  "topics": [
+    "hackintosh",
+    "opencore",
+    "opencore-efi",
+    "efi",
+    "macos",
+    "ocboot",
+    "desktop",
+    "intel",
+    "hp",
+    "elitedesk"
+  ],
+  "models": [
+    {
+      "rel": "台式机/Intel/HP/EliteDesk/EliteDesk 600 G5 DM",
+      "slug": "hp-elitedesk-600-g5-dm-efi",
+      "title_en": "HP EliteDesk 600 G5 DM",
+      "folder": "HP-EliteDesk-600-G5-DM",
+      "version": "1.0.8"
+    },
+    {
+      "rel": "台式机/Intel/HP/EliteDesk/EliteDesk 800 G1 DM",
+      "slug": "hp-elitedesk-800-g1-dm-efi",
+      "title_en": "HP EliteDesk 800 G1 DM",
+      "folder": "HP-EliteDesk-800-G1-DM",
+      "version": "1.0.8"
+    },
+    {
+      "rel": "台式机/Intel/HP/EliteDesk/EliteDesk 800 G2 SFF",
+      "slug": "hp-elitedesk-800-g2-dm-efi",
+      "title_en": "HP EliteDesk 800 G2 DM",
+      "folder": "HP-EliteDesk-800-G2-DM",
+      "version": "1.0.8"
+    },
+    {
+      "rel": "台式机/Intel/HP/EliteDesk/EliteDesk 800 G3 DM 35W",
+      "slug": "hp-elitedesk-800-g3-dm-35w-efi",
+      "title_en": "HP EliteDesk 800 G3 DM 35W",
+      "folder": "HP-EliteDesk-800-G3-DM-35W",
+      "version": "1.0.8"
+    },
+    {
+      "rel": "台式机/Intel/HP/EliteDesk/EliteDesk 800 G4 DM 35W_800 G5 Desktop Mini",
+      "slug": "hp-elitedesk-800-g4-g5-desktop-mini-efi",
+      "title_en": "HP EliteDesk 800 G4 G5 Desktop Mini",
+      "folder": "HP-EliteDesk-800-G4-G5-Desktop-Mini",
+      "version": "1.0.8"
+    },
+    {
+      "rel": "台式机/Intel/HP/EliteDesk/EliteDesk 800 G6 Desktop Mini PC",
+      "slug": "hp-elitedesk-800-g6-mini-efi",
+      "title_en": "HP EliteDesk 800 G6 Mini",
+      "folder": "HP-EliteDesk-800-G6-Mini",
+      "version": "1.0.8"
+    }
+  ]
+}
