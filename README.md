@@ -17,12 +17,12 @@
 
 ## Supported Models
 
-- **HP EliteDesk 600 G5 DM** — [EFI Download](https://github.com/ocboot/HP-EliteDesk-Hackintosh-EFI/releases/download/latest/HP-EliteDesk-600-G5-DM-EFI.7z) · [Details](https://ocboot.com/hp-elitedesk-600-g5-dm-efi/)
-- **HP EliteDesk 800 G1 DM** — [EFI Download](https://github.com/ocboot/HP-EliteDesk-Hackintosh-EFI/releases/download/latest/HP-EliteDesk-800-G1-DM-EFI.7z) · [Details](https://ocboot.com/hp-elitedesk-800-g1-dm-efi/)
-- **HP EliteDesk 800 G2 DM** — [EFI Download](https://github.com/ocboot/HP-EliteDesk-Hackintosh-EFI/releases/download/latest/HP-EliteDesk-800-G2-DM-EFI.7z) · [Details](https://ocboot.com/hp-elitedesk-800-g2-dm-efi/)
-- **HP EliteDesk 800 G3 DM 35W** — [EFI Download](https://github.com/ocboot/HP-EliteDesk-Hackintosh-EFI/releases/download/latest/HP-EliteDesk-800-G3-DM-35W-EFI.7z) · [Details](https://ocboot.com/hp-elitedesk-800-g3-dm-35w-efi/)
-- **HP EliteDesk 800 G4 G5 Desktop Mini** — [EFI Download](https://github.com/ocboot/HP-EliteDesk-Hackintosh-EFI/releases/download/latest/HP-EliteDesk-800-G4-G5-Desktop-Mini-EFI.7z) · [Details](https://ocboot.com/hp-elitedesk-800-g4-g5-desktop-mini-efi/)
-- **HP EliteDesk 800 G6 Mini** — [EFI Download](https://github.com/ocboot/HP-EliteDesk-Hackintosh-EFI/releases/download/latest/HP-EliteDesk-800-G6-Mini-EFI.7z) · [Details](https://ocboot.com/hp-elitedesk-800-g6-mini-efi/)
+- **HP EliteDesk 600 G5 DM** — [EFI Download](https://github.com/ocboot/HP-EliteDesk-Hackintosh-EFI/releases/download/latest/HP-EliteDesk-600-G5-DM-EFI.7z) · [Details](https://ocboot.com/hp-elitedesk-600-g5-dm-hackintosh-efi/)
+- **HP EliteDesk 800 G1 DM** — [EFI Download](https://github.com/ocboot/HP-EliteDesk-Hackintosh-EFI/releases/download/latest/HP-EliteDesk-800-G1-DM-EFI.7z) · [Details](https://ocboot.com/hp-elitedesk-800-g1-dm-hackintosh-efi/)
+- **HP EliteDesk 800 G2 DM** — [EFI Download](https://github.com/ocboot/HP-EliteDesk-Hackintosh-EFI/releases/download/latest/HP-EliteDesk-800-G2-DM-EFI.7z) · [Details](https://ocboot.com/hp-elitedesk-800-g2-dm-hackintosh-efi/)
+- **HP EliteDesk 800 G3 DM 35W** — [EFI Download](https://github.com/ocboot/HP-EliteDesk-Hackintosh-EFI/releases/download/latest/HP-EliteDesk-800-G3-DM-35W-EFI.7z) · [Details](https://ocboot.com/hp-elitedesk-800-g3-dm-35w-hackintosh-efi/)
+- **HP EliteDesk 800 G4 G5 Desktop Mini** — [EFI Download](https://github.com/ocboot/HP-EliteDesk-Hackintosh-EFI/releases/download/latest/HP-EliteDesk-800-G4-G5-Desktop-Mini-EFI.7z) · [Details](https://ocboot.com/hp-elitedesk-800-g4-g5-desktop-mini-hackintosh-efi/)
+- **HP EliteDesk 800 G6 Mini** — [EFI Download](https://github.com/ocboot/HP-EliteDesk-Hackintosh-EFI/releases/download/latest/HP-EliteDesk-800-G6-Mini-EFI.7z) · [Details](https://ocboot.com/hp-elitedesk-800-g6-mini-hackintosh-efi/)
 
 ## Installation Guide
 
